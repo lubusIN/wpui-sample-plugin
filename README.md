@@ -19,7 +19,7 @@ WPUI is a design pattern library built upon wordpress components Which gives you
 
 [LUBUS](http://lubus.in) is a web design agency based in Mumbai.
 
-<a href="https://cal.com/lubus">
+<a href="https://book.lubus.in/">
 <img src="https://raw.githubusercontent.com/lubusIN/.github/refs/heads/main/profile/banner.png" />
 </a>
 
